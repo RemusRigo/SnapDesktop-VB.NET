@@ -23,7 +23,7 @@ SnapDesktop: a screensaver helper that takes screenshots of the desktop
 
 ## User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and uninstall.
+See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation and uninstall.
 
 
 
@@ -43,6 +43,7 @@ See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and 
 
 ## Roadmap
 
+* 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-10-11: Fix: replace some function to be compatible with .NET 4.8
 * 2026-10-11: Fix: App crashes if workstation is locked or screensaver is running
 * 2026-10-10: Add: Take screenshot every minute
